@@ -14,6 +14,10 @@
     header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:46px; }
     .brand { font-size:clamp(28px,4vw,42px); font-weight:800; letter-spacing:-.04em; color:var(--blue); }
     .contact { color:var(--muted); font-size:14px; text-decoration:none; }
+    .links { display:flex; align-items:center; flex-wrap:wrap; gap:14px; }
+    .xlink { display:inline-flex; align-items:center; gap:8px; min-height:38px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--text); text-decoration:none; font-weight:700; font-size:14px; }
+    .xlink svg { width:16px; height:16px; fill:currentColor; }
+    .xlink:hover { border-color:var(--blue); }
     .hero { max-width:720px; margin-bottom:34px; }
     h1 { margin:0 0 14px; font-size:clamp(36px,7vw,64px); line-height:1.02; letter-spacing:-.055em; }
     .lead { margin:0; color:var(--muted); font-size:clamp(17px,2.4vw,21px); line-height:1.55; }
@@ -33,7 +37,7 @@
 </head>
 <body>
   <main class="wrap">
-    <header><div class="brand">Pierre28th Apps</div><a class="contact" href="mailto:pierre28th@gmail.com">pierre28th@gmail.com</a></header>
+    <header><div class="brand">Pierre28th Apps</div><div class="links"><a class="xlink" href="https://x.com/PAToolsApps" target="_blank" rel="noopener" aria-label="PAToolsApps sur X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>@PAToolsApps</a><a class="contact" href="mailto:pierre28th@gmail.com">pierre28th@gmail.com</a></div></header>
     <section class="hero"><h1>Choisissez votre application</h1><p class="lead">Retrouvez l’assistance et les politiques de confidentialité de mes applications iOS et Mac.<br><span lang="en">Choose an app to access its support and privacy information.</span></p></section>
     <section class="grid" aria-label="Applications">
       <article class="card"><div class="icon"><img src="/healthtool-icon.webp" alt="" width="58" height="58"></div><h2>HealthTool</h2><p>Analyse, visualisation et gestion de vos activités enregistrées dans Apple Santé.</p><div class="actions"><a class="button primary" href="/healthtool/">Politique de confidentialité</a><a class="button" href="mailto:pierre28th@gmail.com?subject=Assistance%20HealthTool">Assistance</a></div></article>
